@@ -2,11 +2,26 @@
 set -eu
 
 project="crewstead-local-check-$$"
+override=$(mktemp)
+cat > "$override" <<'YAML'
+services:
+  livekit:
+    ports: !override
+      - "127.0.0.1::7880"
+      - "127.0.0.1::7881"
+      - "127.0.0.1::50000/udp"
+  storage:
+    ports: !override
+      - "127.0.0.1::9000"
+      - "127.0.0.1::9001"
+YAML
+export COMPOSE_FILE="compose.yaml:$override"
 export CREWSTEAD_ADMIN_EMAIL="admin@compose.test"
 export CREWSTEAD_ADMIN_PASSWORD="synthetic-compose-password"
 export CREWSTEAD_TIMEZONE="UTC"
 cleanup() {
   CREWSTEAD_WEB_BIND='127.0.0.1:' docker compose -p "$project" down --volumes
+  rm -f "$override"
 }
 trap cleanup EXIT HUP INT TERM
 
