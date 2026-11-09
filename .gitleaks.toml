@@ -1,0 +1,37 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Public synthetic fixture or browser storage key; owner: maintainers; review by 2027-11-09"
+regexTarget = "secret"
+regexes = ['''^crewstead\.prefs\.v1$''']
+
+[[allowlists]]
+description = "Public synthetic fixture or browser storage key; owner: maintainers; review by 2027-11-09"
+regexTarget = "secret"
+regexes = ['''^synthetic\-secret\-synthetic\-secret\-1234$''']
+
+[[allowlists]]
+description = "Public synthetic fixture or browser storage key; owner: maintainers; review by 2027-11-09"
+regexTarget = "secret"
+regexes = ['''^Ah336EeZ1Yu3Bd9MhzmEOjsttiZjZZNttKc6fRkAiUg$''']
+
+[[allowlists]]
+description = "Public synthetic fixture or browser storage key; owner: maintainers; review by 2027-11-09"
+regexTarget = "secret"
+regexes = ['''^iB4AszOwH12JwcDBxpd7QBX_Zv3yCaADewPkF1MTErc$''']
+
+[[allowlists]]
+description = "Public synthetic fixture or browser storage key; owner: maintainers; review by 2027-11-09"
+regexTarget = "secret"
+regexes = ['''^Ah336EeZ1Yu3Bd9MhzmEOjsttiZjZZNttKc6fRkAiUg$''']
+
+[[allowlists]]
+description = "Public synthetic fixture or browser storage key; owner: maintainers; review by 2027-11-09"
+regexTarget = "secret"
+regexes = ['''^synthetic\-secret\-synthetic\-secret\-1234$''']
+
+[[allowlists]]
+description = "Public synthetic fixture or browser storage key; owner: maintainers; review by 2027-11-09"
+regexTarget = "secret"
+regexes = ['''^oddkin\.prefs\.v1$''']
